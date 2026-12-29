@@ -25,7 +25,7 @@ class MainWindow(QMainWindow):
         layout.addWidget(self.timer_widget)
         
         # Create start/stop button
-        self.start_stop_button = QPushButton("Start Joyrney")
+        self.start_stop_button = QPushButton("Start Journey")
         self.start_stop_button.setFixedHeight(50)
         self.start_stop_button.clicked.connect(self.toggle_meditation)
         layout.addWidget(self.start_stop_button)
